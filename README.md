@@ -10,6 +10,7 @@ pushing all leetcode dsa problems here
 | [0053-maximum-subarray](https://github.com/Ayu146/DSA/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Ayu146/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Ayu146/DSA/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/Ayu146/DSA/tree/master/0268-missing-number) |
 ## String
 |  |
 | ------- |
@@ -22,6 +23,7 @@ pushing all leetcode dsa problems here
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Ayu146/DSA/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/Ayu146/DSA/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -39,10 +41,12 @@ pushing all leetcode dsa problems here
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Ayu146/DSA/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/Ayu146/DSA/tree/master/0268-missing-number) |
 ## Sorting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Ayu146/DSA/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/Ayu146/DSA/tree/master/0268-missing-number) |
 ## Counting
 |  |
 | ------- |
@@ -51,4 +55,12 @@ pushing all leetcode dsa problems here
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Ayu146/DSA/tree/master/0169-majority-element) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Ayu146/DSA/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Ayu146/DSA/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
