@@ -7,6 +7,7 @@ pushing all leetcode dsa problems here
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Ayu146/DSA/tree/master/0014-longest-common-prefix) |
+| [0053-maximum-subarray](https://github.com/Ayu146/DSA/tree/master/0053-maximum-subarray) |
 | [0189-rotate-array](https://github.com/Ayu146/DSA/tree/master/0189-rotate-array) |
 ## String
 |  |
@@ -24,4 +25,12 @@ pushing all leetcode dsa problems here
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Ayu146/DSA/tree/master/0189-rotate-array) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Ayu146/DSA/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Ayu146/DSA/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
