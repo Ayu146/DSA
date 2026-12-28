@@ -15,6 +15,7 @@ pushing all leetcode dsa problems here
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Ayu146/DSA/tree/master/0014-longest-common-prefix) |
+| [0242-valid-anagram](https://github.com/Ayu146/DSA/tree/master/0242-valid-anagram) |
 ## Trie
 |  |
 | ------- |
@@ -41,11 +42,13 @@ pushing all leetcode dsa problems here
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Ayu146/DSA/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/Ayu146/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Ayu146/DSA/tree/master/0268-missing-number) |
 ## Sorting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Ayu146/DSA/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/Ayu146/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Ayu146/DSA/tree/master/0268-missing-number) |
 ## Counting
 |  |
