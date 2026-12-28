@@ -4,10 +4,10 @@ class Solution {
             return false;
         }
         String newstr = s+s;
-        if (!newstr.contains(goal)){
-            return false;
-        }else{
+        if (newstr.contains(goal)){
             return true;
+        }else{
+            return false;
 
         }
         
