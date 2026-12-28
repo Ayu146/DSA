@@ -16,6 +16,7 @@ pushing all leetcode dsa problems here
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Ayu146/DSA/tree/master/0014-longest-common-prefix) |
 | [0242-valid-anagram](https://github.com/Ayu146/DSA/tree/master/0242-valid-anagram) |
+| [0392-is-subsequence](https://github.com/Ayu146/DSA/tree/master/0392-is-subsequence) |
 | [0796-rotate-string](https://github.com/Ayu146/DSA/tree/master/0796-rotate-string) |
 ## Trie
 |  |
@@ -30,6 +31,7 @@ pushing all leetcode dsa problems here
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Ayu146/DSA/tree/master/0189-rotate-array) |
+| [0392-is-subsequence](https://github.com/Ayu146/DSA/tree/master/0392-is-subsequence) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -39,6 +41,7 @@ pushing all leetcode dsa problems here
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Ayu146/DSA/tree/master/0053-maximum-subarray) |
+| [0392-is-subsequence](https://github.com/Ayu146/DSA/tree/master/0392-is-subsequence) |
 ## Hash Table
 |  |
 | ------- |
