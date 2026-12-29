@@ -30,6 +30,7 @@ pushing all leetcode dsa problems here
 ## Two Pointers
 |  |
 | ------- |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Ayu146/DSA/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0189-rotate-array](https://github.com/Ayu146/DSA/tree/master/0189-rotate-array) |
 | [0392-is-subsequence](https://github.com/Ayu146/DSA/tree/master/0392-is-subsequence) |
 ## Divide and Conquer
@@ -78,6 +79,7 @@ pushing all leetcode dsa problems here
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Ayu146/DSA/tree/master/0021-merge-two-sorted-lists) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Ayu146/DSA/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Ayu146/DSA/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0203-remove-linked-list-elements](https://github.com/Ayu146/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Ayu146/DSA/tree/master/0206-reverse-linked-list) |
