@@ -6,6 +6,7 @@ pushing all leetcode dsa problems here
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Ayu146/DSA/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/Ayu146/DSA/tree/master/0014-longest-common-prefix) |
 | [0053-maximum-subarray](https://github.com/Ayu146/DSA/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Ayu146/DSA/tree/master/0169-majority-element) |
@@ -49,6 +50,7 @@ pushing all leetcode dsa problems here
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Ayu146/DSA/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/Ayu146/DSA/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/Ayu146/DSA/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Ayu146/DSA/tree/master/0242-valid-anagram) |
