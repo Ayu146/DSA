@@ -25,6 +25,7 @@ pushing all leetcode dsa problems here
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Ayu146/DSA/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/Ayu146/DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Ayu146/DSA/tree/master/0268-missing-number) |
 ## Two Pointers
