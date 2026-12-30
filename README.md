@@ -30,6 +30,7 @@ pushing all leetcode dsa problems here
 ## Two Pointers
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Ayu146/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Ayu146/DSA/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0189-rotate-array](https://github.com/Ayu146/DSA/tree/master/0189-rotate-array) |
 | [0392-is-subsequence](https://github.com/Ayu146/DSA/tree/master/0392-is-subsequence) |
@@ -78,6 +79,7 @@ pushing all leetcode dsa problems here
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Ayu146/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/Ayu146/DSA/tree/master/0021-merge-two-sorted-lists) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Ayu146/DSA/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Ayu146/DSA/tree/master/0083-remove-duplicates-from-sorted-list) |
