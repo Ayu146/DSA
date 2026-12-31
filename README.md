@@ -19,6 +19,7 @@ pushing all leetcode dsa problems here
 | [0242-valid-anagram](https://github.com/Ayu146/DSA/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/Ayu146/DSA/tree/master/0392-is-subsequence) |
 | [0796-rotate-string](https://github.com/Ayu146/DSA/tree/master/0796-rotate-string) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Ayu146/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Trie
 |  |
 | ------- |
@@ -102,4 +103,8 @@ pushing all leetcode dsa problems here
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Ayu146/DSA/tree/master/0141-linked-list-cycle) |
+## Stack
+|  |
+| ------- |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Ayu146/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 <!---LeetCode Topics End-->
